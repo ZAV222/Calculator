@@ -30,8 +30,7 @@ button{
 #text{
     width: 442px;
     height: 100px;
-    align-items: left;
-    direction: rtl;
+    text-align: right;
     font-size: 40px;
 }
 
